@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16293d8fd3230364db11aa0ed4d2cc2a, type: 3}
+  m_Name: Kairon
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  displayName: "\uCE74\uC774\uB860"
+  role: "\uB9C8\uBC95 \uACF5\uACA9\uD615"
+  bodyColor: {r: 0.55, g: 0.45, b: 0.95, a: 1}
+  maxHp: 900
+  attack: 130
+  defense: 40
+  speed: 95
+  maxEnergy: 120
+  basicAttack: {fileID: 11400000, guid: 215ef89fb89808440ba3d4b5170d550c, type: 2}
+  skill: {fileID: 11400000, guid: dbfeb8aa2d2c8804fb1e163319578799, type: 2}
+  ultimate: {fileID: 11400000, guid: a66ad3480c820bf45893041ae6628ebf, type: 2}
